@@ -1,0 +1,281 @@
+.kd-experience {
+  --kd-exp-gold: #c9a44c;
+  --kd-exp-gold-light: #e4c77c;
+  --kd-exp-gold-line: rgba(201, 164, 76, 0.22);
+  --kd-exp-muted: #94a3b8;
+  --kd-exp-text: #f8fafc;
+
+  margin-top: clamp(4rem, 8vw, 7rem);
+  border-top: 1px solid rgba(148, 163, 184, 0.16);
+  padding-top: clamp(2.5rem, 5vw, 4rem);
+  color: var(--kd-exp-text);
+  font-family: 'Inter', var(--font-body), sans-serif;
+  position: relative;
+}
+
+.kd-experience__eyebrow {
+  margin: 0;
+  color: var(--kd-exp-gold);
+  font: 600 0.6rem/1 'JetBrains Mono', monospace;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+
+.kd-experience__heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.kd-experience__heading h3 {
+  margin: 0;
+  color: var(--kd-exp-text);
+  font-family: 'Space Grotesk', var(--font-display), sans-serif;
+  font-size: clamp(2rem, 4.2vw, 3.4rem);
+  font-weight: 600;
+  letter-spacing: -0.055em;
+  line-height: 1.04;
+}
+
+.kd-experience__metadata {
+  flex: 0 0 auto;
+  border: 1px solid var(--kd-exp-gold-line);
+  padding: 0.65rem 0.8rem;
+  color: var(--kd-exp-gold-light);
+  font: 500 0.56rem/1 'JetBrains Mono', monospace;
+  letter-spacing: 0.16em;
+  white-space: nowrap;
+}
+
+.kd-experience__description {
+  max-width: 43rem;
+  margin: 0.85rem 0 0;
+  color: var(--kd-exp-muted);
+  font-size: 0.9rem;
+  line-height: 1.68;
+}
+
+.kd-experience__feature {
+  display: grid;
+  grid-template-columns: minmax(15rem, 0.78fr) minmax(0, 1.22fr);
+  gap: 0;
+  margin-top: clamp(2rem, 4vw, 3rem);
+  border: 1px solid rgba(201, 164, 76, 0.2);
+  background-color: #0b0d10;
+  background-image: linear-gradient(rgba(201, 164, 76, 0.025) 1px, transparent 1px), linear-gradient(90deg, rgba(201, 164, 76, 0.025) 1px, transparent 1px), linear-gradient(135deg, rgba(255,255,255,.025), transparent 45%);
+  background-size: 32px 32px, 32px 32px, auto;
+}
+
+.kd-experience__company {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-content: start;
+  gap: 1rem 1.25rem;
+  align-content: start;
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.kd-experience__logo {
+  display: grid;
+  width: 4.5rem;
+  height: 4.5rem;
+  place-items: center;
+  border: 1px solid var(--kd-exp-gold-line);
+  background: rgba(201, 164, 76, 0.04);
+  color: var(--kd-exp-gold-light);
+  font: 600 0.75rem/1 'JetBrains Mono', monospace;
+  letter-spacing: 0.18em;
+}
+
+.kd-experience__kicker,
+.kd-experience__project-head p {
+  margin: 0;
+  color: var(--kd-exp-gold);
+  font: 600 0.54rem/1 'JetBrains Mono', monospace;
+  letter-spacing: 0.18em;
+}
+
+.kd-experience__company-copy h4 {
+  margin: 0.7rem 0 0;
+  font-family: 'Space Grotesk', var(--font-display), sans-serif;
+  font-size: clamp(1.45rem, 2.4vw, 2rem);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1.14;
+}
+
+.kd-experience__company-meta {
+  margin: 0.45rem 0 0;
+  color: var(--kd-exp-muted);
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+
+.kd-experience__facts {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  margin: 1.25rem 0 0;
+  border-top: 1px solid rgba(148, 163, 184, 0.16);
+  padding-top: 1rem;
+}
+
+.kd-experience__facts dt {
+  color: rgba(148, 163, 184, 0.62);
+  font: 500 0.52rem/1 'JetBrains Mono', monospace;
+  letter-spacing: 0.16em;
+}
+
+.kd-experience__facts dd {
+  margin: 0.45rem 0 0;
+  color: rgba(226, 232, 240, 0.9);
+  font-size: 0.76rem;
+  line-height: 1.5;
+}
+
+.kd-experience__status::before {
+  display: inline-block;
+  width: 0.38rem;
+  height: 0.38rem;
+  margin-right: 0.45rem;
+  border-radius: 50%;
+  background: var(--kd-exp-gold);
+  content: '';
+  vertical-align: 0.02rem;
+}
+
+.kd-experience__project {
+  border-left: 1px solid rgba(201, 164, 76, 0.35);
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.kd-experience__project-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.kd-experience__project h5 {
+  margin: 1.2rem 0 0;
+  font-family: 'Space Grotesk', var(--font-display), sans-serif;
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  line-height: 1.1;
+}
+
+.kd-experience__project-subtitle {
+  margin: 0.6rem 0 0;
+  color: var(--kd-exp-gold-light);
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+
+.kd-experience__project-description {
+  max-width: 42rem;
+  margin: 0.8rem 0 0;
+  color: var(--kd-exp-muted);
+  font-size: 0.86rem;
+  line-height: 1.75;
+}
+
+.kd-experience__contributions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem 1.5rem;
+  margin: 1.3rem 0 0;
+  padding: 1.1rem 0 0;
+  border-top: 1px solid rgba(148, 163, 184, 0.16);
+  list-style: none;
+}
+
+.kd-experience__contributions li {
+  position: relative;
+  padding-left: 0.9rem;
+  color: var(--kd-exp-muted);
+  font-size: 0.72rem;
+  line-height: 1.55;
+}
+
+.kd-experience__contributions li::before {
+  position: absolute;
+  left: 0;
+  color: var(--kd-exp-gold);
+  content: '—';
+}
+
+.kd-experience__stack {
+  margin-top: 1.3rem;
+  border-top: 1px solid rgba(201, 164, 76, 0.22);
+  padding-top: 1rem;
+}
+
+.kd-experience__stack p {
+  margin: 0;
+  color: var(--kd-exp-gold);
+  font: 600 0.52rem/1 'JetBrains Mono', monospace;
+  letter-spacing: 0.16em;
+}
+
+.kd-experience__stack ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.5rem;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.kd-experience__stack li {
+  border: 1px solid rgba(201, 164, 76, 0.18);
+  padding: 0.32rem 0.5rem;
+  color: rgba(226, 232, 240, 0.72);
+  font: 500 0.5rem/1 'JetBrains Mono', monospace;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 900px) {
+  .kd-experience__feature {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .kd-experience__project {
+    border-top: 1px solid var(--kd-exp-gold-line);
+    border-left: 0;
+    padding-top: 1.75rem;
+    padding-left: 0;
+  }
+
+}
+
+@media (max-width: 760px) {
+  .kd-experience {
+    margin-top: 3.5rem;
+    padding-top: 2rem;
+  }
+
+  .kd-experience__heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .kd-experience__company {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .kd-experience__logo {
+    grid-row: auto;
+  }
+
+  .kd-experience__contributions {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .kd-experience__project { border-top: 1px solid var(--kd-exp-gold-line); border-left: 0; }
+}
